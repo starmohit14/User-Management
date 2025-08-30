@@ -1,0 +1,170 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #0077cc;
+  color: white;
+}
+
+.navbar a {
+  color: white;
+  margin-left: 1.5rem;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.container {
+  padding: 2rem;
+}
+
+/* Table (Desktop) */
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.user-table th,
+.user-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.user-table th {
+  background-color: #f4f4f4;
+  font-weight: bold;
+}
+
+.user-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Buttons */
+button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  margin: 0 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button.edit {
+  background-color: #0077cc;
+  color: white;
+}
+
+button.delete {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* User Form */
+.user-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.user-form label {
+  margin-top: 1rem;
+  font-weight: 500;
+}
+
+.user-form input {
+  padding: 0.6rem;
+  margin-top: 0.3rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.user-form button {
+  margin-top: 1.5rem;
+  background-color: #28a745;
+  color: white;
+  font-weight: bold;
+}
+
+/* ✅ Responsive Table - Modern Mobile Look */
+@media (max-width: 768px) {
+  .user-table,
+  .user-table thead,
+  .user-table tbody,
+  .user-table th,
+  .user-table tr,
+  .user-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .user-table thead {
+    display: none;
+  }
+
+  .user-table tr {
+    margin-bottom: 1.2rem;
+    background: #fff;
+    border-radius: 12px;
+    padding: 1rem 1.2rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  }
+
+  .user-table td {
+    display: flex;
+    flex-direction: column;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid #eee;
+  }
+
+  .user-table td:last-child {
+    border-bottom: none;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-top: 0.5rem;
+  }
+
+  .user-table td::before {
+    content: attr(data-label);
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #777;
+    margin-bottom: 0.3rem;
+  }
+
+  .user-table td span {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #222;
+  }
+
+  /* Buttons full-width on very small screens */
+  .user-table button {
+    flex: 1;
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+}
+
